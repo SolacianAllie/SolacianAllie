@@ -10,7 +10,7 @@
   <a href="https://github.com/SolacianAllie/InterstellarPilot-OpenFrontier">IP3:OpenBackport</a>
   <h2>Forks</h2>
   <a href="https://github.com/SolacianAllie/Frame-HEV-Power-Level-SFX">Frame HEV Power Level SFX</a> |
-  <a href="https://github.com/SolacianAllie/FrameWork">FrameWork (This was pulled to main recently)</a>
+  <a href="https://github.com/SolacianAllie/FrameWork">FrameWork (This was pulled to main recently)</a> |
   <a href="https://github.com/SolacianAllie/steam-frame-full-keyboard">Frame Full Keyboard</a>
   <h2>Visits</h2>
   <img alt="Visit Counter" src="https://count.getloli.com/@SolacianAllieGithubVisits?name=SolacianAllieGithubVisits&theme=booru-lisu&padding=1&offset=0&align=bottom&scale=1&pixelated=1&darkmode=auto"/>
